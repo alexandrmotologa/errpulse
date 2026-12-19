@@ -147,10 +147,10 @@ errpulse/
 ## 3. Detailed Implementation Tasks
 
 ### Task 1: Repository Setup and Portfolio Synchronization
-- Initialize Git repository in `B:\workgit\errpulse`.
+- Initialize Git repository at the project root.
 - Create GitHub public repository `alexandrmotologa/errpulse`.
 - Set repository description and strictly couple 12 targeted topics covering primary domain, protocols, patterns, and stack.
-- Register ErrPulse in `B:\workgit\mtlg-site\projects.json` and `B:\workgit\mtlglabs-space\projects.json` with status `dev`.
+- Register ErrPulse in the portfolio catalog with status `dev`.
 - Rebuild portfolio sites with `sync.js`, verify with `compare_projects.js`, and commit/push.
 
 ### Task 2: Go Backend Foundations and SQLite WAL Storage
